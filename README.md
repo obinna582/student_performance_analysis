@@ -8,12 +8,12 @@ Link: https://www.kaggle.com/datasets/arfeenkabir/student-performance-factors
 Licence: MIT
 
 Models used:
-Linear Regression
-Random Forest Regressor
-Gradient Boosting Regressor
+Linear Regression,
+Random Forest Regressor,
+Gradient Boosting Regressor,
 Tuned Random Forest Regressor
 
 Evaluation metrics:
-MAE
-RMSE
+MAE,
+RMSE,
 R2 Score
